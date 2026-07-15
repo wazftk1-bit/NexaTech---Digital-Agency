@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaTech - Digital Agency</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="logo"><i class="fas fa-rocket"></i> NexaTech</div>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#team">Team</a>
+                <a href="#contact">Contact</a>
+                <button class="nav-cta" onclick="scrollToContact()">Get a Quote</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fas fa-award"></i> Award-Winning Digital Agency</div>
+            <h1>We Build <span>Digital Experiences</span> That Matter</h1>
+            <p>Transform your vision into reality with our cutting-edge web development, mobile apps, and digital marketing solutions. We create experiences that captivate and convert.</p>
+            <div class="hero-buttons">
+                <button class="btn-glow" onclick="scrollToContact()">Start Your Project</button>
+                <button class="btn-outline" onclick="document.getElementById('portfolio').scrollIntoView()">View Our Work</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats-bar">
+        <div class="stats-inner">
+            <div class="stat-item-hero">
+                <h3 class="counter" data-target="250">0</h3>
+                <p>Projects Delivered</p>
+            </div>
+            <div class="stat-item-hero">
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item-hero">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item-hero">
+                <h3 class="counter" data-target="12">0</h3>
+                <p>Team Members</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="section" id="services">
+        <div class="section-header animate-on-scroll">
+            <h2>Our Services</h2>
+            <p>Comprehensive digital solutions tailored to your business needs</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Custom websites and web applications built with modern technologies. From landing pages to complex SaaS platforms, we deliver pixel-perfect results.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Mobile Apps</h3>
+                <p>Native and cross-platform mobile applications for iOS and Android. We create intuitive, high-performance apps that users love.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                <h3>UI/UX Design</h3>
+                <p>User-centered design that combines aesthetics with functionality. We create interfaces that are beautiful, intuitive, and conversion-focused.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                <h3>Digital Marketing</h3>
+                <p>Data-driven marketing strategies that grow your brand. SEO, social media, PPC, and content marketing that delivers measurable ROI.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon"><i class="fas fa-cloud"></i></div>
+                <h3>Cloud Solutions</h3>
+                <p>Scalable cloud infrastructure and DevOps services. We help you migrate, optimize, and manage your cloud presence on AWS, Azure, or GCP.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Cybersecurity</h3>
+                <p>Protect your digital assets with our comprehensive security audits, penetration testing, and ongoing security monitoring services.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section portfolio" id="portfolio">
+        <div class="section-header animate-on-scroll">
+            <h2>Our Portfolio</h2>
+            <p>Some of our recent work that we are proud of</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="E-Commerce Platform">
+                <div class="portfolio-overlay">
+                    <span class="tag">E-Commerce</span>
+                    <h3>ShopMax Platform</h3>
+                    <p>Full-featured e-commerce solution with AI recommendations</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Dashboard">
+                <div class="portfolio-overlay">
+                    <span class="tag">SaaS</span>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Real-time data visualization for enterprise clients</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600" alt="Mobile App">
+                <div class="portfolio-overlay">
+                    <span class="tag">Mobile</span>
+                    <h3>FitTrack App</h3>
+                    <p>Health and fitness tracking with social features</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600" alt="Branding">
+                <div class="portfolio-overlay">
+                    <span class="tag">Branding</span>
+                    <h3>Luxe Brand Identity</h3>
+                    <p>Complete brand redesign for luxury fashion house</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600" alt="Fintech">
+                <div class="portfolio-overlay">
+                    <span class="tag">Fintech</span>
+                    <h3>PayFlow System</h3>
+                    <p>Secure payment processing with blockchain integration</p>
+                </div>
+            </div>
+            <div class="portfolio-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" alt="Corporate">
+                <div class="portfolio-overlay">
+                    <span class="tag">Corporate</span>
+                    <h3>TeamSync Portal</h3>
+                    <p>Enterprise collaboration platform for remote teams</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="team">
+        <div class="section-header animate-on-scroll">
+            <h2>Meet Our Team</h2>
+            <p>The talented people behind our success</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card animate-on-scroll">
+                <div class="team-avatar">AJ</div>
+                <h3>Alex Johnson</h3>
+                <p>CEO & Founder</p>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="team-card animate-on-scroll">
+                <div class="team-avatar">SM</div>
+                <h3>Sarah Mitchell</h3>
+                <p>Creative Director</p>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                </div>
+            </div>
+            <div class="team-card animate-on-scroll">
+                <div class="team-avatar">DK</div>
+                <h3>David Kim</h3>
+                <p>Lead Developer</p>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-stack-overflow"></i></a>
+                </div>
+            </div>
+            <div class="team-card animate-on-scroll">
+                <div class="team-avatar">EW</div>
+                <h3>Emma Wilson</h3>
+                <p>Marketing Head</p>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="section-header animate-on-scroll">
+            <h2>Get In Touch</h2>
+            <p>Have a project in mind? Let us talk about it</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info animate-on-scroll">
+                <h3>Let us Build Something Amazing Together</h3>
+                <p>Whether you have a clear vision or just a rough idea, we are here to help. Our team will work with you to understand your goals and create a solution that exceeds your expectations.</p>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Address</h4>
+                        <p>123 Tech Street, San Francisco, CA 94105</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>hello@nexatech.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form animate-on-scroll" onsubmit="handleContact(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="John" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Doe" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Interested In</label>
+                    <select>
+                        <option>Web Development</option>
+                        <option>Mobile App</option>
+                        <option>UI/UX Design</option>
+                        <option>Digital Marketing</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><i class="fas fa-rocket"></i> NexaTech</div>
+                <p>We are a full-service digital agency helping businesses grow through innovative technology solutions and creative design.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <a href="#">Web Development</a>
+                <a href="#">Mobile Apps</a>
+                <a href="#">UI/UX Design</a>
+                <a href="#">Digital Marketing</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Our Team</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 NexaTech Digital Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toastMsg">Message sent successfully!</span></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
